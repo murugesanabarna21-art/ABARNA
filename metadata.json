@@ -1,0 +1,9 @@
+{
+  "name": "Copy of AgroShield AI - Smart Farmer Assistant",
+  "description": "An advanced AI-powered assistant for farmers to detect crop diseases, receive treatment advice in any language via voice, and monitor weather-based risks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
